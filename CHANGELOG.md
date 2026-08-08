@@ -6,6 +6,14 @@
 > Forward-looking plan: [`ROADMAP.md`](./ROADMAP.md).
 
 <details open>
+<summary><b>1.5.2</b> · 2026-08-08</summary>
+
+### CLI Patch
+- Refresh the CLI dependency graph to apply audited security fixes and restore the supported TypeScript toolchain pins.
+
+</details>
+
+<details>
 <summary><b>1.5.1</b> · 2026-08-08</summary>
 
 ### CLI Patch
